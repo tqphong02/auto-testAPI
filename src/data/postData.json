@@ -1,0 +1,12 @@
+[
+  {
+    "userId": 1,
+    "title": "foo",
+    "body": "bar"
+  },
+  {
+    "userId": 2,
+    "title": "hello",
+    "body": "world"
+  }
+]
